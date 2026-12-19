@@ -32,11 +32,7 @@ func main() {
 <!--START_SECTION:waka-->
 
 ```txt
-Markdown     3 hrs 3 mins          ███████████░░░░░░░░░░░░░░   44.58 %
-Kotlin       1 hr 53 mins          ███████░░░░░░░░░░░░░░░░░░   27.49 %
-TypeScript   1 hr 26 mins          █████▒░░░░░░░░░░░░░░░░░░░   20.99 %
-CSS          16 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.99 %
-Other        11 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.79 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
