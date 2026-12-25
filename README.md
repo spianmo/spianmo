@@ -32,11 +32,11 @@ func main() {
 <!--START_SECTION:waka-->
 
 ```txt
-TypeScript      25 hrs 19 mins        ██████████░░░░░░░░░░░░░░░   39.83 %
-JavaScript      18 hrs 54 mins        ███████▒░░░░░░░░░░░░░░░░░   29.74 %
-Markdown        7 hrs 56 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.49 %
-C++             7 hrs 49 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.30 %
-Other           1 hr 52 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.96 %
+TypeScript      24 hrs 3 mins         ██████████▒░░░░░░░░░░░░░░   41.35 %
+JavaScript      16 hrs 17 mins        ███████░░░░░░░░░░░░░░░░░░   28.00 %
+C++             7 hrs 47 mins         ███▒░░░░░░░░░░░░░░░░░░░░░   13.40 %
+Markdown        7 hrs 4 mins          ███░░░░░░░░░░░░░░░░░░░░░░   12.17 %
+Other           1 hr 36 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.76 %
 ```
 
 <!--END_SECTION:waka-->
